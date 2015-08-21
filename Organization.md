@@ -18,7 +18,7 @@ This person is in charge of organizing the tutorials
 These people (around 10) are in charge of submission reviews
 
 
-## Material
+## Accomodation
 
 - Two tutorial rooms, capacity should be around 100 people each
 - One conference room, capacity is should be around 200/250 people
