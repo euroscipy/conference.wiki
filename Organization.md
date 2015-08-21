@@ -1,3 +1,10 @@
+## Dates
+
+EuroScipy is usually held during the last week of August:
+
+* Tutorials: Wednesday and Thursday
+* Conference: Friday and Saturday
+* Sprints: Sunday
 
 
 ## Roles
