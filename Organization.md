@@ -7,6 +7,14 @@ EuroScipy is usually held during the last week of August:
 * Sprints: Sunday
 
 
+## Accomodation
+
+- Two tutorial rooms, capacity should be around 100 people each
+- One conference room, capacity is should be around 200/250 people
+- One place for poster, not too far from the conference room
+- One place for eat/drink during lunch
+
+
 ## Roles
 
 #### Conference chair
@@ -23,11 +31,3 @@ This person is in charge of organizing the tutorials
 
 #### Program committee
 These people (around 10) are in charge of submission reviews
-
-
-## Accomodation
-
-- Two tutorial rooms, capacity should be around 100 people each
-- One conference room, capacity is should be around 200/250 people
-- One place for poster, not too far from the conference room
-- One place for eat/drink during lunch
