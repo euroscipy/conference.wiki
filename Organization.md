@@ -29,5 +29,5 @@ EuroScipy is usually held during the last week of August:
 * **Tutorial Chair**  
   This person is in charge of organizing the tutorials
 
-* **Program committee** 
+* **Program committee**  
   These people (around 10) are in charge of submission reviews
