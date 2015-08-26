@@ -1,7 +1,7 @@
 
 ### Github
   https://github.com/euroscipy  
-  **Contact**: Nelle Varoquaux
+  **Contact**: Nelle Varoquaux, David Cournapeau, Pierre de Buyl, Nicolas Rougier
 
 ### Mailing list
   https://mail.python.org/mailman/listinfo/euroscipy-org  
@@ -14,4 +14,3 @@
 ### Twitter
   @EuroSciPy  
   **Contact**: Emmanuelle Gouillard
-
