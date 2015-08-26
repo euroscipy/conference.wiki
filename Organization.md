@@ -17,17 +17,17 @@ EuroScipy is usually held during the last week of August:
 
 ## Roles
 
-#### Conference chair
-This person is in charge of the local organization, taking care of finding rooms for tutorials, catering and registration.
+* **Conference chair**  
+  This person is in charge of the local organization, taking care of finding rooms for tutorials, catering and registration.
 
-#### Webmaster
-This person is in charge of the euroscipy website handling submission, review and pard registration.
+* **Webmaster**  
+  This person is in charge of the euroscipy website handling submission, review and pard registration.
 
-#### Program Chair
-This person is in charge of the review process and to  establish the final program.
+* **Program Chair** 
+  This person is in charge of the review process and to  establish the final program.
 
-#### Tutorial Chair
-This person is in charge of organizing the tutorials
+* **Tutorial Chair**  
+  This person is in charge of organizing the tutorials
 
-#### Program committee
-These people (around 10) are in charge of submission reviews
+* **Program committee** 
+  These people (around 10) are in charge of submission reviews
