@@ -8,11 +8,11 @@
   Contact: Nicolas Pettiaux
 
 ### Website
-  http://www.euroscipy.org 
+  http://www.euroscipy.org  
   Contact: Pierre de Buyl
 
 ### Twitter
-  @EuroSciPy 
+  @EuroSciPy  
   Contact: Emmanuelle Gouillard
 
 
