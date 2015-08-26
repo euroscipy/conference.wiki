@@ -13,4 +13,4 @@
 
 ### Twitter
   @EuroSciPy  
-  **Contact**: Emmanuelle Gouillard
+  **Contact**: Emmanuelle Gouillard, Pierre de Buyl
