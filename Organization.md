@@ -13,6 +13,7 @@ EuroScipy is usually held during the last week of August:
 - One conference room, capacity is should be around 200/250 people
 - One place for poster, not too far from the conference room
 - One place for eat/drink during lunch
+- Electric supplies for ~150 people
 
 
 ## Roles
