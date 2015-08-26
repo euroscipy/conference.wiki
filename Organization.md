@@ -6,6 +6,11 @@ EuroScipy is usually held during the last week of August:
 * **Conference**: Friday and Saturday
 * **Sprints**: Sunday
 
+## Costs
+
+Conference fees includes lunchs and coffee-breaks and is cheaper for academics. To encourage people to register long before the conference starts, there is usually an early-bird discount.
+
+
 
 ## Accomodation
 
