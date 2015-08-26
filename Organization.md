@@ -22,10 +22,10 @@ EuroScipy is usually held during the last week of August:
   This person is in charge of the local organization, taking care of finding rooms for tutorials, catering and registration.
 
 * **Webmaster**  
-  This person is in charge of the euroscipy website handling submission, review and pard registration.
+  This person is in charge of the euroscipy website handling submission, review and payment system
 
 * **Program Chair** 
-  This person is in charge of the review process and to  establish the final program.
+  This person is in charge of the review process and to establish the final program.
 
 * **Tutorial Chair**  
   This person is in charge of organizing the tutorials
