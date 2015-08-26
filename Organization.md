@@ -24,7 +24,7 @@ EuroScipy is usually held during the last week of August:
 * **Webmaster**  
   This person is in charge of the euroscipy website handling submission, review and payment system
 
-* **Program Chair** 
+* **Program Chair**  
   This person is in charge of the review process and to establish the final program.
 
 * **Tutorial Chair**  
