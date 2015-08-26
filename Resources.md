@@ -7,8 +7,8 @@
   **Contact**: Nicolas Rougier, Nelle Varoquaux, Pierre de Buyl, Ralf Gommers, Didrik Pinte
 
 ### Twitter
-  @EuroSciPy  
-  **Contact**: Emmanuelle Gouillard, Pierre de Buyl
+  [@EuroSciPy](https://twitter.com/EuroSciPy)  
+  **Contact**: Emmanuelle Gouillart, Pierre de Buyl
 
 ### Github
   https://github.com/euroscipy  
