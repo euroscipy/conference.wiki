@@ -5,9 +5,7 @@ research and state of the art industry. It gathers around 250 scientists from ac
 ***
 
 
-The EuroSciPy conference was initiated in Leipzig in 2008 and 2009. In 2010 and 2011 it moved to Paris, then to Brussels in 2012 and 2013, and Cambridge in 2014 & 2015.
-
-Archives of previous conferences are available:
+The EuroSciPy conference was initiated in Leipzig in 2008 and 2009. In 2010 and 2011 it moved to Paris, then to Brussels in 2012 and 2013, and Cambridge in 2014 & 2015:
 
 - [EuroSciPy 2015, Cambridge, UK](https://www.euroscipy.org/2015/)
 - [EuroSciPy 2014, Cambridge, UK](https://www.euroscipy.org/2014/)
