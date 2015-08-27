@@ -10,6 +10,10 @@ EuroSciPy is usually held during the last week of August:
 
 Conference fees includes lunches and coffee-breaks and is cheaper for academics. To encourage people to register long before the conference starts, there is usually an early-bird discount.
 
+## Budget
+
+The major items in the budget are: catering, travel costs for the keynote speakers and the venue.
+
 ## Accommodation
 
 - Two tutorial rooms, capacity should be around 100 people (beginner track) and 200 people (advanced track)
