@@ -1,6 +1,6 @@
 ## Dates
 
-EuroScipy is usually held during the last week of August:
+EuroSciPy is usually held during the last week of August:
 
 * **Tutorials**: Wednesday and Thursday
 * **Conference**: Friday and Saturday
@@ -8,13 +8,11 @@ EuroScipy is usually held during the last week of August:
 
 ## Costs
 
-Conference fees includes lunchs and coffee-breaks and is cheaper for academics. To encourage people to register long before the conference starts, there is usually an early-bird discount.
+Conference fees includes lunches and coffee-breaks and is cheaper for academics. To encourage people to register long before the conference starts, there is usually an early-bird discount.
 
+## Accommodation
 
-
-## Accomodation
-
-- Two tutorial rooms, capacity should be around 100 people each
+- Two tutorial rooms, capacity should be around 100 people (beginner track) and 200 people (advanced track)
 - One conference room, capacity is should be around 200/250 people
 - One place for poster, not too far from the conference room
 - One place for eat/drink during lunch
