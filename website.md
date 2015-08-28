@@ -18,18 +18,21 @@ URL: https://github.com/EuroPython/djep
 System used for EuroPython
 
 ### EasyChair
+**abstracts**  
 URL: http://easychair.org/  
 Additional info:
 https://agiletribe.wordpress.com/2014/01/25/not-so-easychair-hints/
 http://www.muelaner.com/management/easychair/
 
 ### WordPress
+**web**  
 URL: https://wordpress.com/
 
 Registration: plugin https://wordpress.org/plugins/event-espresso-free/
 
+### Eventbrite
+**registration**  
+URL: https://www.eventbrite.com/
+
 ### regonline
 URL: https://www.regonline.com/
-
-### Eventbrite
-URL: https://www.eventbrite.com/
