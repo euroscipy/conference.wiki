@@ -11,6 +11,12 @@ solution.
 
 ## Solutions
 
+### djep
+**web**, **abstracts**  
+URL: https://github.com/EuroPython/djep
+
+System used for EuroPython
+
 ### EasyChair
 URL: http://easychair.org/  
 Additional info:
